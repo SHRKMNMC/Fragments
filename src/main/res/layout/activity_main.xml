@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- Botones de fragments -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:layout_gravity="center_horizontal">
+
+        <Button
+            android:id="@+id/btnFragment1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="First fragment"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnFragment2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Second fragment" />
+    </LinearLayout>
+
+    <!-- Contenedor de fragments -->
+    <FrameLayout
+        android:id="@+id/contenedorFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:background="#E0E0E0" />
+
+</LinearLayout>
